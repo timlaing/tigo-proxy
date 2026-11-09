@@ -4,8 +4,6 @@ on:
   workflow_run:
     workflows: ["Dependabot Auto Merge"]
     types: [completed]
-  schedule:
-    - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
 
 permissions: {}
